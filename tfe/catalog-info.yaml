@@ -14,7 +14,31 @@ spec:
   lifecycle: prd
   system: bootstrap
   dependsOn:
-    - resource:gcp-vm
+    - resource:gcp-gke
+    - resource:cloud-sql
+  dependencyOf:
+    - component:github-selfhost
+---
+apiVersion: backstage.io/v1alpha1
+kind: Resource
+metadata:
+  name: gcp-gke
+  description: GCP GKE
+spec:
+  type: compute
+  owner: user:guest
+  system: bootstrap
+---
+apiVersion: backstage.io/v1alpha1
+kind: Resource
+metadata:
+  name: cloud-sql
+  description: cloud-sql(postgres)
+spec:
+  type: storage
+  owner: user:guest
+  system: bootstrap
+
 
 
 
