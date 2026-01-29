@@ -1,6 +1,14 @@
 apiVersion: backstage.io/v1alpha1
 kind: Domain
 metadata:
+  name: platform
+  description: platform
+spec:
+  owner: user:guest
+---
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
   name: bootstrap
   description: bootstrap
 spec:
