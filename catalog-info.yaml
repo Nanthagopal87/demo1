@@ -13,6 +13,7 @@ metadata:
   description: bootstrap
 spec:
   owner: user:guest
+  domain: platform
 ---
 apiVersion: backstage.io/v1alpha1
 kind: Location
