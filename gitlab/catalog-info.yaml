@@ -13,6 +13,8 @@ spec:
   owner: user:guest
   lifecycle: prd
   system: bootstrap
+  dependsOn:
+    - resource:default/gcp-vm
 ---
 apiVersion: backstage.io/v1alpha1
 kind: Resource
