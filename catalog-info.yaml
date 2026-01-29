@@ -13,3 +13,13 @@ metadata:
   description: bootstrap
 spec:
   owner: user:guest
+---
+apiVersion: backstage.io/v1alpha1
+kind: Location
+metadata:
+  name: cloudops-templates
+spec:
+  targets:
+    - .gitlab/catalog-info.yaml
+    - .tfe/catalog-info.yaml
+
