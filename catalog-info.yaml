@@ -17,9 +17,9 @@ spec:
 apiVersion: backstage.io/v1alpha1
 kind: Location
 metadata:
-  name: cloudops-templates
+  name: bootstrap-catalogs
 spec:
   targets:
-    - .gitlab/catalog-info.yaml
-    - .tfe/catalog-info.yaml
+    - ./gitlab/catalog-info.yaml
+    - ./tfe/catalog-info.yaml
 
