@@ -22,4 +22,4 @@ metadata:
 spec:
   type: vm
   owner: user:guest
-  system: botstrap
+  system: bootstrap
