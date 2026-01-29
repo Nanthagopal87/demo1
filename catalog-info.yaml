@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: github-selfhost
+  annotations:
+    # Option 1: Using the Project ID (Most reliable)
+    #gitlab.com/project-id: '67382291' # Find this on your GitLab project home page
+    
+    # Option 2: Using the Project Slug (Alternative)
+    #gitlab.com/project-slug: 'cloudopsedge/SpringDemo'
+spec:
+  type: service
+  owner: user:guest
+  lifecycle: prd
