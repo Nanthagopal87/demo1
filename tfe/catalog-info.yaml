@@ -12,3 +12,6 @@ spec:
   type: service
   owner: user:guest
   lifecycle: prd
+  system: bootstrap
+
+
