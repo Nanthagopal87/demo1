@@ -13,3 +13,13 @@ spec:
   owner: user:guest
   lifecycle: prd
   system: bootstrap
+---
+apiVersion: backstage.io/v1alpha1
+kind: Resource
+metadata:
+  name: gcp-vm
+  description: GCP VM
+spec:
+  type: vm
+  owner: user:guest
+  system: botstrap
