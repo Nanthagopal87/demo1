@@ -13,5 +13,8 @@ spec:
   owner: user:guest
   lifecycle: prd
   system: bootstrap
+  dependsOn:
+    - resource:gcp-vm
+
 
 
